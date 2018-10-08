@@ -58,16 +58,23 @@ You should see a bunch of commented Python code, this is where you can either un
 Press i on your keyboard to activate -INSERT-. Then at the top of the file type:
 
 c = get_config()
-> 
-'# Notebook config this is where you saved your pem cert
+
+\# Notebook config this is where you saved your pem cert
+
 c.NotebookApp.certfile = u'/home/ubuntu/certs/mycert.pem' 
-# Run on all IP addresses of your instance
+
+\# Run on all IP addresses of your instance
+
 c.NotebookApp.ip = '*'
-# Don't open browser by default
-c.NotebookApp.open_browser = False  
-# Fix port to 8888
+
+Don't open browser by default
+
+.NotebookApp.open_browser = False  
+
+\# Fix port to 8888
+
 c.NotebookApp.port = 8888
-> 
+
 Once you’ve typed/pasted this code in your config file, press Esc to stop inserting. Then type a colon : and then type wq to write and quit the editor.
 
 ### Step 9: Check that Jupyter Notebook is working
